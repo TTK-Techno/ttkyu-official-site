@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>東海帝都急行｜運行情報</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">HIGASI TEIKYU</div>
+  <div class="company-name">
+    東海帝都急行電気鉄道・バス株式会社
+    <link rel="stylesheet" href="style.css">
+  </div>
+</header>
+
+  
+<main>
+  <section class="hero">
+    <p>HIGASITEIKYU RAILWAY</p>
+    <h1>運行情報</h1>
+    <p>現在の列車運行状況をお知らせします。</p>
+    <link rel="stylesheet" href="style.css">
+  </section>
+
+  
+<section class="overall-operation">
+  <div class="overall-heading">
+    <h2>東帝急 総合運行情報</h2>
+    <span id="overall-status" class="overall-badge">
+      確認中
+    </span>
+  </div>
+
+  <div id="overall-message" class="overall-message">
+    運行情報を確認しています。
+  </div>
+
+  <p class="overall-caption">
+    東帝急の全路線の運行状況をお知らせします。
+  </p>
+</section>
+
+  
+<section class="news">
+  <h2>東帝急からのお知らせ</h2>
+
+  
+<div class="news-list">
+
+  <div class="news-item">
+    <span class="news-tag important">重要</span>
+    <span class="news-date">2026.12.25</span>
+
+    <h3>年末年始の運行について</h3>
+    <p>年末年始期間中の列車運行についてお知らせします。</p>
+
+    <button class="news-button"
+      onclick="toggleNews('news1')">
+      お知らせ全文を読む ▼
+    </button>
+
+    <div class="news-full" id="news1">
+      <p>
+        平素より東海帝都急行をご利用いただき、
+        誠にありがとうございます。
+      </p>
+      <p>
+        年末年始期間中の列車運行につきましては、
+        休日ダイヤでの運行を予定しております。
+      </p>
+      <p>
+        ご利用のお客様は、最新の運行情報をご確認ください。
+      </p>
+      <p>東海帝都急行電気鉄道・バス株式会社</p>
+    </div>
+  </div>
+
+  <div class="news-item">
+    <span class="news-tag info">お知らせ</span>
+    <span class="news-date">2026.12.25</span>
+
+    <h3>公式ウェブサイトを開設しました</h3>
+    <p>東帝急公式ウェブサイトを開設しました。</p>
+
+    <button class="news-button"
+      onclick="toggleNews('news2')">
+      お知らせ全文を読む ▼
+    </button>
+
+    <div class="news-full" id="news2">
+      <p>
+        東海帝都急行公式ウェブサイトをご覧いただき、
+        ありがとうございます。
+      </p>
+      <p>
+        このたび、公式ウェブサイトを新設いたしました。
+        運行情報や各種お知らせを掲載してまいります。
+      </p>
+      <p>今後とも東帝急をよろしくお願いいたします。</p>
+    </div>
+  </div>
+
+</div>
+</section>
+
+  
+<section class="operation">
+  <h2>路線別運行情報</h2>
+
+  
+<div class="line-card" id="line1-card">
+  <h3>濃松新線</h3>
+  <div id="line1-status" class="status">確認中</div>
+  <p id="line1-detail"></p>
+
+  <button class="detail-button"
+    onclick="toggleDetail('line1')">
+    運行情報の詳細を見る ▼
+  </button>
+
+  <div id="line1-more" class="detail-content">
+    <h4>遅延情報</h4>
+    <p id="line1-reason"></p>
+    <p id="line1-section"></p>
+    <p id="line1-notice"></p>
+  </div>
+</div>
+
+<div class="line-card" id="line2-card">
+  <h3>まつもとエアポートライン</h3>
+  <div id="line2-status" class="status">確認中</div>
+  <p id="line2-detail"></p>
+
+  <button class="detail-button"
+    onclick="toggleDetail('line2')">
+    運行情報の詳細を見る ▼
+  </button>
+
+  <div id="line2-more" class="detail-content">
+    <h4>遅延情報</h4>
+    <p id="line2-reason"></p>
+    <p id="line2-section"></p>
+    <p id="line2-notice"></p>
+  </div>
+</div>
+</section>
+
+  
+<section class="route-map">
+  <h2>路線図</h2>
+  <p class="route-description">
+    濃松新線・まつもとエアポートライン
+  </p>
+
+  <div class="route-legend">
+    <span class="legend-ns">● 濃松新線</span>
+    <span class="legend-ma">● まつもとエアポートライン</span>
+  </div>
+
+  
+<div class="station-search">
+  <input
+    type="text"
+    id="station-search-input"
+    placeholder="駅名・駅番号・読み仮名で検索..."
+    oninput="searchStations()"
+  >
+  <button onclick="clearStationSearch()">クリア</button>
+</div>
+
+<p id="search-result-count" class="search-result-count">
+  全28駅を表示しています。
+</p>
+
+  <div class="route-map-layout">
+    <div id="station-list" class="station-list">
+      路線図を読み込んでいます。
+    </div>
+
+    <div id="station-info" class="station-info">
+      <h3>駅情報</h3>
+      <p>駅名をクリックすると詳細が表示されます。</p>
+    </div>
+  </div>
+</section>
+
+
+<p id="update-time" class="update-time"></p>
+</main>
+
+<footer>
+  © 東海帝都急行電気鉄道・バス株式会社
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
