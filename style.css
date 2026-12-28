@@ -780,3 +780,29 @@ footer {
   margin: 0;
   font-size: 0.95rem;
 }
+
+
+.vehicle-description {
+  color: #555;
+  line-height: 1.9;
+  margin: 12px 0;
+}
+
+.vehicle-spec {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.vehicle-spec th,
+.vehicle-spec td {
+  border: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.vehicle-spec th {
+  background: #f1f4f7;
+  width: 35%;
+  color: #17466b;
+}
