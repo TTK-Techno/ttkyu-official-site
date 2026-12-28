@@ -814,3 +814,14 @@ footer {
 .container p {
   font-family: inherit;
 }
+
+.page-content {
+  padding: 30px 20px;
+}
+
+.page-content h1,
+.page-content h2,
+.page-content p {
+  margin-left: 0;
+  margin-right: 0;
+}
