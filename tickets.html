@@ -11,13 +11,25 @@
 
 
 <header class="header">
-  <a href="index.html" class="home-link">
-    <div class="logo">HIGASI TEIKYU</div>
-    <div class="company-name">
-      架空鉄道 東海帝都急行電気鉄道・バス株式会社
-    </div>
-  </a>
-</header>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <a href="index.html" class="home-link">
+      <div class="logo">HIGASI TEIKYU</div>
+      <div class="company-name">
+        架空鉄道 東海帝都急行電気鉄道・バス株式会社
+      </div>
+    </a>
+  </header>
+
+  <nav id="site-menu" class="site-menu">
+    <button class="menu-close" onclick="toggleMenu()">×</button>
+    <h2>メニュー</h2>
+    <a href="index.html">トップページ</a>
+    <a href="index.html">運行情報</a>
+    <a href="index.html">路線図・駅情報</a>
+    <a href="tickets.html">おトクなきっぷ</a>
+    <a href="vehicles.html">車両紹介</a>
+  </nav>
 
   <div class="page-title">
   <h1>おトクなきっぷ</h1>
