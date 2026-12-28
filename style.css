@@ -1123,3 +1123,9 @@ body.subpage footer {
     font-size: 1.8rem;
   }
 }
+
+body.subpage footer p {
+  line-height: 2;
+  font-size: 12px;
+  margin: 0;
+}
