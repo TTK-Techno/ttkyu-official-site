@@ -825,3 +825,301 @@ footer {
   margin-left: 0;
   margin-right: 0;
 }
+
+
+/* =================================
+   東帝急 下層ページ 共通デザイン
+   Navy × White × Gold
+================================= */
+
+body.subpage {
+  background: #F4F6F9;
+  color: #263445;
+}
+
+/* ヘッダー */
+body.subpage .header {
+  background: #102C4A;
+  color: white;
+  padding: 18px 7%;
+  border-bottom: 4px solid #C7A653;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+}
+
+body.subpage .logo {
+  color: white;
+  letter-spacing: 1px;
+}
+
+body.subpage .company-name {
+  color: #D8E1EB;
+}
+
+body.subpage .menu-toggle {
+  color: white;
+}
+
+/* ハンバーガーメニュー */
+body.subpage .site-menu {
+  background: #FFFFFF;
+}
+
+body.subpage .site-menu h2 {
+  color: #102C4A;
+}
+
+body.subpage .site-menu a {
+  color: #263445;
+  border-bottom: 1px solid #E1E7EE;
+}
+
+body.subpage .site-menu a:hover {
+  background: #F4F6F9;
+  color: #102C4A;
+  border-left: 3px solid #C7A653;
+}
+
+/* ページタイトル */
+body.subpage .page-title {
+  background: #102C4A;
+  color: white;
+  max-width: none;
+  margin: 0 0 35px;
+  padding: 48px 20px;
+  border-bottom: 5px solid #C7A653;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+body.subpage .page-title h1 {
+  color: white;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+body.subpage .page-title p {
+  color: #D8E1EB;
+}
+
+/* 各ページのコンテンツ幅 */
+body.subpage .ticket-page,
+body.subpage .vehicle-list,
+body.subpage .page-content {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 24px 20px 50px;
+}
+
+/* 施設ページのタイトル */
+body.subpage .page-content > h1 {
+  color: #102C4A;
+  border-bottom: 3px solid #C7A653;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+/* 施設ページの説明文 */
+body.subpage .page-content > p {
+  line-height: 1.9;
+  color: #465568;
+}
+
+/* ページ内ナビゲーション */
+body.subpage .ticket-nav {
+  gap: 10px;
+}
+
+body.subpage .ticket-nav a {
+  background: white;
+  color: #102C4A;
+  border: 1px solid #DCE3EB;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  transition: 0.2s;
+}
+
+body.subpage .ticket-nav a:hover {
+  background: #102C4A;
+  color: white;
+  border-color: #102C4A;
+}
+
+/* セクション */
+body.subpage .ticket-section {
+  background: white;
+  border: 1px solid #E1E7EE;
+  border-radius: 16px;
+  padding: 26px;
+  margin-bottom: 26px;
+  box-shadow: 0 3px 12px rgba(16,44,74,0.06);
+}
+
+body.subpage .ticket-section h2,
+body.subpage .vehicle-list > h2,
+body.subpage .page-content > h2 {
+  border-left: 5px solid #C7A653;
+  padding-left: 14px;
+  color: #102C4A;
+  font-size: 1.45rem;
+  margin-top: 0;
+}
+
+/* チケット・車両カード */
+body.subpage .ticket-card,
+body.subpage .vehicle-card {
+  background: white;
+  border: 1px solid #E1E7EE;
+  border-radius: 14px;
+  padding: 24px;
+  margin: 18px 0;
+  box-shadow: 0 3px 10px rgba(16,44,74,0.05);
+  transition: 0.2s;
+}
+
+body.subpage .ticket-card:hover,
+body.subpage .vehicle-card:hover {
+  box-shadow: 0 6px 18px rgba(16,44,74,0.10);
+  transform: translateY(-2px);
+}
+
+body.subpage .ticket-card h3,
+body.subpage .vehicle-card h3 {
+  color: #102C4A;
+  font-size: 1.35rem;
+  margin-top: 0;
+}
+
+body.subpage .ticket-card h4,
+body.subpage .vehicle-card h4 {
+  color: #17466B;
+  margin-top: 24px;
+}
+
+/* 車両紹介 */
+body.subpage .vehicle-description {
+  color: #465568;
+  line-height: 1.9;
+  margin: 12px 0;
+}
+
+/* チケットのラベル */
+body.subpage .ticket-label {
+  background: #102C4A;
+  color: white;
+  border-left: 4px solid #C7A653;
+  border-radius: 5px;
+}
+
+/* 料金表示 */
+body.subpage .ticket-price {
+  background: #F4F6F9;
+  border: 1px solid #E1E7EE;
+  border-radius: 10px;
+}
+
+body.subpage .ticket-price strong {
+  color: #102C4A;
+}
+
+/* スペック表 */
+body.subpage .vehicle-spec {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 14px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+body.subpage .vehicle-spec th,
+body.subpage .vehicle-spec td {
+  border: 1px solid #E1E7EE;
+  padding: 11px 13px;
+  text-align: left;
+}
+
+body.subpage .vehicle-spec th {
+  background: #EDF2F7;
+  color: #102C4A;
+  font-weight: 700;
+}
+
+body.subpage .vehicle-spec td {
+  background: white;
+  color: #263445;
+}
+
+/* 戻るリンク */
+body.subpage main a {
+  color: #17466B;
+}
+
+body.subpage main a:hover {
+  color: #C7A653;
+}
+
+/* フッター */
+body.subpage footer {
+  background: #102C4A;
+  color: white;
+  border-top: 4px solid #C7A653;
+  padding: 28px 20px;
+  text-align: center;
+}
+
+/* =================================
+   スマートフォン対応
+================================= */
+
+@media (max-width: 700px) {
+
+  body.subpage .header {
+    padding: 15px 5%;
+  }
+
+  body.subpage .logo {
+    font-size: 23px;
+  }
+
+  body.subpage .company-name {
+    font-size: 10px;
+  }
+
+  body.subpage .page-title {
+    padding: 38px 18px;
+    margin-bottom: 25px;
+  }
+
+  body.subpage .page-title h1 {
+    font-size: 1.7rem;
+  }
+
+  body.subpage .ticket-page,
+  body.subpage .vehicle-list,
+  body.subpage .page-content {
+    padding: 15px 14px 40px;
+  }
+
+  body.subpage .ticket-section {
+    padding: 18px;
+    border-radius: 12px;
+  }
+
+  body.subpage .ticket-card,
+  body.subpage .vehicle-card {
+    padding: 18px;
+  }
+
+  body.subpage .vehicle-spec {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  body.subpage .vehicle-spec th {
+    width: auto;
+  }
+
+  body.subpage .ticket-price strong {
+    font-size: 1.8rem;
+  }
+}
