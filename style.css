@@ -736,3 +736,47 @@ footer {
   font-size: 30px;
   cursor: pointer;
 }
+
+
+/* 車両紹介ページ */
+
+.vehicle-list {
+  max-width: 1000px;
+  margin: 0 auto 50px;
+  padding: 20px;
+}
+
+.vehicle-list h2 {
+  color: #17466b;
+  font-size: 1.4rem;
+  border-left: 5px solid #17466b;
+  padding-left: 12px;
+  margin: 35px 0 18px;
+}
+
+.vehicle-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: 0.2s;
+}
+
+.vehicle-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+.vehicle-card h3 {
+  color: #17466b;
+  font-size: 1.2rem;
+  margin: 0 0 8px;
+}
+
+.vehicle-card p {
+  color: #666;
+  margin: 0;
+  font-size: 0.95rem;
+}
