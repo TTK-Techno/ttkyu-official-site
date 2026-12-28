@@ -372,3 +372,9 @@ function clearStationSearch() {
 
   searchStations();
 }
+
+
+function toggleMenu() {
+  document.getElementById("site-menu")
+    .classList.toggle("active");
+}
