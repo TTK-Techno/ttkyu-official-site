@@ -839,24 +839,24 @@ body.subpage {
 
 /* ヘッダー */
 body.subpage .header {
-  background: #102C4A;
-  color: white;
+  background: #F5D000;
+  color: #222222;
   padding: 18px 7%;
-  border-bottom: 4px solid #C7A653;
+  border-bottom: 5px solid #C7A653;
   box-shadow: 0 3px 12px rgba(0,0,0,0.12);
 }
 
 body.subpage .logo {
-  color: white;
+  color: #222222;
   letter-spacing: 1px;
 }
 
 body.subpage .company-name {
-  color: #D8E1EB;
+  color: #333333;
 }
 
 body.subpage .menu-toggle {
-  color: white;
+  color: #222222;
 }
 
 /* ハンバーガーメニュー */
