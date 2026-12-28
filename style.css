@@ -806,3 +806,11 @@ footer {
   width: 35%;
   color: #17466b;
 }
+
+
+/* 車両整備施設案内の見出し・本文 */
+.container h1,
+.container h2,
+.container p {
+  font-family: inherit;
+}
