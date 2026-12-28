@@ -525,3 +525,46 @@ footer {
     width: 100%;
   }
 }
+
+/* おトクなきっぷページ */
+.ticket-page {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.ticket-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.ticket-nav a {
+  display: block;
+  padding: 12px 20px;
+  background: #eaf2f8;
+  color: #17466b;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.ticket-nav a:hover {
+  background: #17466b;
+  color: white;
+}
+
+.ticket-section {
+  background: white;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.ticket-section h2 {
+  border-left: 5px solid #17466b;
+  padding-left: 12px;
+  color: #17466b;
+}
